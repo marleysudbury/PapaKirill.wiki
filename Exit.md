@@ -1,1 +1,1 @@
-Exit is a command in Papa Kirill's Pizzeria. It quits the game, returning the player to the environment from which they launched it.
+Exit is a [[command|Controls and commands]] within [[Papa Kirill's Pizzeria|Home]]. It quits the game, returning the player to the environment from which they launched it.
