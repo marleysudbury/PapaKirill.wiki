@@ -1,0 +1,1 @@
+Speech is a [[command|Controls and commands]] within [[Papa Kirill's Pizzeria|Home]]. It displays a separate section of evidence, the characters to whom the player has spoken. Currently there are only two characters to whom the player can speak ([[Christine|Christine Szymankowszczyzna]] and [[Octavio|Octavio Ricca]]).
