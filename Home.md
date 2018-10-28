@@ -1,6 +1,9 @@
-Welcome to the PapaKirill wiki, home of Papa Kirill's Pizzaria adventure!
+Welcome to the PapaKirill wiki, home of Papa Kirill's Pizzeria adventure!
 
-Documentation: https://docs.google.com/document/d/151McOoFVXpCquN62GWsAhyBxGqN_sonRP9j76y06wyM/
+![Title screen](https://github.com/marleysudbury/PapaKirill/blob/master/papakirill.PNG)
+The title screen of Papa Kirill's Pizzeria v1, displayed on Windows CMD.
+
+Documentation: https://docs.google.com/document/d/151McOoFVXpCquN62GWsAhyBxGqN_sonRP9j76y06wyM/.
 
 Specification:
 * Mini-map
