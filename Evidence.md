@@ -1,0 +1,1 @@
+Evidence is a command in Papa Kirill's Pizzeria. It allows the player to recap all the evidence they have collected up to that point. Anything displayed by this command (i.e. that which is in the 'evidence inventory') can be reinspected using the [[inspect command|Inspect]].
