@@ -6,4 +6,4 @@ Evidence that may be inspected in a room is shown in the room description with a
 
 ## Format
 
-**ins**pect **evidence_name**
+**ins**pect _evidence_name_
