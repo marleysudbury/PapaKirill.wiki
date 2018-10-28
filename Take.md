@@ -4,4 +4,4 @@ Currently, only two items can be taken: the [[revolver]] and [[rounds]] for it. 
 
 ## Format
 
-**t**pect _item_name_
+**t**ake _item_name_
